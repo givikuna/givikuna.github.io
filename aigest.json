@@ -2,6 +2,9 @@
     "dirs": {
         "public": {
             "ignore": true
+        },
+        "docs": {
+            "ignore": true
         }
     }
 }
