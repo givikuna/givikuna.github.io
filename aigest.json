@@ -1,5 +1,5 @@
 {
-    "dirs": {
+    "dir": {
         "public": {
             "ignore": true
         },
