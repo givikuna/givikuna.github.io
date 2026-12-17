@@ -9,5 +9,6 @@
         ".vscode": {
             "ignore": true
         }
-    }
+    },
+    "excludeFile": ["package-lock.json", "flake.lock"]
 }
